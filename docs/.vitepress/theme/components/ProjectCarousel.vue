@@ -267,7 +267,7 @@ onUnmounted(() => {
 
 .carousel-viewport {
   position: relative;
-  background: #0d1117;
+  background: var(--carousel-viewport-bg, #eef2f6);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -322,7 +322,7 @@ onUnmounted(() => {
 
 .zoom-hint-badge:hover {
   background: var(--vp-c-brand-1);
-  color: #fff;
+  color: var(--carousel-badge-hover-color, #fff);
 }
 
 .nav-arrow {

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Accessible Blue to Pink Gradient for Light Mode -->
+    <linearGradient id="grad-pastel-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d5f99" />
+      <stop offset="100%" stop-color="#db2777" />
+    </linearGradient>
+
+    <!-- Light Card Fill -->
+    <linearGradient id="grad-light-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98" />
+      <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0.98" />
+    </linearGradient>
+
+    <!-- Gradient Data Flow Line -->
+    <linearGradient id="grad-line-pastel-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d5f99" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#9333ea" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#db2777" stop-opacity="0.55" />
+    </linearGradient>
+
+    <!-- Soft Elevation Shadow -->
+    <filter id="card-shadow-light" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <!-- Background Decorative Grid Circles -->
+  <g opacity="0.22">
+    <circle cx="250" cy="210" r="185" stroke="#1d5f99" stroke-width="1.2" stroke-dasharray="4 6" />
+    <circle cx="250" cy="210" r="125" stroke="#db2777" stroke-width="1.2" stroke-dasharray="2 4" />
+  </g>
+
+  <!-- Connection Data Paths -->
+  <path d="M120 110 L250 170 L380 110" stroke="url(#grad-line-pastel-light)" stroke-width="2.5" stroke-dasharray="6 4" />
+  <path d="M250 170 L250 270" stroke="url(#grad-line-pastel-light)" stroke-width="2.5" />
+  <path d="M250 270 L130 330" stroke="url(#grad-line-pastel-light)" stroke-width="2.5" stroke-dasharray="6 4" />
+  <path d="M250 270 L370 330" stroke="url(#grad-line-pastel-light)" stroke-width="2.5" stroke-dasharray="6 4" />
+
+  <!-- Node 1: REST & APIs (Top Center) -->
+  <g transform="translate(170, 20)" filter="url(#card-shadow-light)">
+    <rect width="160" height="64" rx="10" fill="url(#grad-light-card)" stroke="#cbd5e1" stroke-width="1.5" />
+    <circle cx="26" cy="32" r="10" fill="#1d5f99" fill-opacity="0.12" stroke="#1d5f99" stroke-width="1.5" />
+    <path d="M22 32 L30 32 M26 28 L26 36" stroke="#1d5f99" stroke-width="1.5" stroke-linecap="round" />
+    <text x="46" y="29" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700">REST &amp; APIs</text>
+    <text x="46" y="46" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10">HTTP / Webhooks</text>
+  </g>
+
+  <!-- Node 2: Core Backend Engine (Center) -->
+  <g transform="translate(150, 140)" filter="url(#card-shadow-light)">
+    <rect width="200" height="84" rx="12" fill="url(#grad-light-card)" stroke="url(#grad-pastel-light)" stroke-width="2" />
+    <rect x="12" y="12" width="176" height="60" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+    <circle cx="34" cy="42" r="14" fill="#1d5f99" fill-opacity="0.12" stroke="#1d5f99" stroke-width="1.5" />
+    <text x="27" y="47" fill="#db2777" font-family="monospace" font-size="13" font-weight="700">☕</text>
+    <text x="58" y="38" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">Java &amp; Spring Boot</text>
+    <text x="58" y="55" fill="#1d5f99" font-family="monospace" font-size="10.5" font-weight="600">Enterprise Backend</text>
+  </g>
+
+  <!-- Node 3: Middleware & Integration (Left) -->
+  <g transform="translate(30, 240)" filter="url(#card-shadow-light)">
+    <rect width="170" height="70" rx="10" fill="url(#grad-light-card)" stroke="#cbd5e1" stroke-width="1.5" />
+    <circle cx="28" cy="35" r="10" fill="#db2777" fill-opacity="0.12" stroke="#db2777" stroke-width="1.5" />
+    <text x="21" y="39" fill="#db2777" font-size="11">🔄</text>
+    <text x="48" y="31" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="700">IBM WebMethods</text>
+    <text x="48" y="48" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10">IBM BAW Integration</text>
+  </g>
+
+  <!-- Node 4: Persistence / Databases (Right) -->
+  <g transform="translate(300, 240)" filter="url(#card-shadow-light)">
+    <rect width="170" height="70" rx="10" fill="url(#grad-light-card)" stroke="#cbd5e1" stroke-width="1.5" />
+    <circle cx="28" cy="35" r="10" fill="#1d5f99" fill-opacity="0.12" stroke="#1d5f99" stroke-width="1.5" />
+    <text x="21" y="40" fill="#1d5f99" font-size="11">💾</text>
+    <text x="48" y="31" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="700">RDBMS Persistence</text>
+    <text x="48" y="48" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10">MariaDB / PostgreSQL</text>
+  </g>
+
+  <!-- Bottom Pulse Status -->
+  <g transform="translate(180, 360)" filter="url(#card-shadow-light)">
+    <rect width="140" height="32" rx="16" fill="#ffffff" stroke="#1d5f99" stroke-width="1.5" stroke-opacity="0.7" />
+    <circle cx="20" cy="16" r="4" fill="#1d5f99">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="34" y="20" fill="#1d5f99" font-family="monospace" font-size="10.5" font-weight="700">SYSTEM HEALTHY</text>
+  </g>
+</svg>

@@ -25,7 +25,7 @@ Looking to bring enterprise-grade backend reliability, system integrations, and 
     <h3 style="margin: 0 0 0.25rem 0; font-size: 1.15rem;">Kenneth_Evan_Ekanayake_Resume.pdf</h3>
     <p style="margin: 0; font-size: 0.875rem; color: var(--vp-c-text-2);">Standard Format (PDF) • Updated 2026</p>
   </div>
-  <a href="/resume.pdf" download="Kenneth_Evan_Ekanayake_Resume.pdf" class="btn-download" style="background: var(--vp-c-brand-1); color: #fff; padding: 0.6rem 1.25rem; border-radius: 8px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">
+  <a href="/resume.pdf" download="Kenneth_Evan_Ekanayake_Resume.pdf" class="btn-download">
     <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
       <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
       <polyline points="7 10 12 15 17 10"></polyline>

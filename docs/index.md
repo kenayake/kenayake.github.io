@@ -5,7 +5,8 @@ hero:
   name: "Kenneth Evan Ekanayake"
   tagline: "Software Engineer & Backend Developer"
   image:
-    src: /hero-graphic.svg
+    light: /hero-graphic-light.svg
+    dark: /hero-graphic.svg
     alt: Enterprise Backend Architecture
   actions:
     - theme: brand
@@ -20,7 +21,8 @@ hero:
 
 features:
   - icon:
-      src: /icons/about.svg
+      light: /icons/about-light.svg
+      dark: /icons/about.svg
       width: 24
       height: 24
       wrap: true
@@ -29,7 +31,8 @@ features:
     link: /about/
     linkText: Read Bio & Education
   - icon:
-      src: /icons/skills.svg
+      light: /icons/skills-light.svg
+      dark: /icons/skills.svg
       width: 24
       height: 24
       wrap: true
@@ -38,7 +41,8 @@ features:
     link: /skills/
     linkText: View Technical Skills
   - icon:
-      src: /icons/experience.svg
+      light: /icons/experience-light.svg
+      dark: /icons/experience.svg
       width: 24
       height: 24
       wrap: true
@@ -47,7 +51,8 @@ features:
     link: /experience/
     linkText: View Experience Timeline
   - icon:
-      src: /icons/projects.svg
+      light: /icons/projects-light.svg
+      dark: /icons/projects.svg
       width: 24
       height: 24
       wrap: true
@@ -56,7 +61,8 @@ features:
     link: /projects/
     linkText: Explore Projects
   - icon:
-      src: /icons/contact.svg
+      light: /icons/contact-light.svg
+      dark: /icons/contact.svg
       width: 24
       height: 24
       wrap: true
